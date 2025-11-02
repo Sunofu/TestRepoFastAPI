@@ -1,0 +1,14 @@
+/app_logger.log
+
+venv/
+env/
+.env
+.env.*
+
+__pycache__/
+
+.vscode/
+.idea/
+
+*.sublime-project
+*.sublime-workspace
